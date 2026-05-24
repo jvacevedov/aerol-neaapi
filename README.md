@@ -201,3 +201,4 @@ http://localhost:8080/swagger-ui.html
 ## Autor
 
 Desarrollado por **jvacevedov** — Generation Colombia · Cohorte 11 · Módulo Spring Boot.
+Guía de:Ana Alvarado · Educadora Tech & Desarrolladora Full Stack · Todos los derechos reservados · linkedin.com/in/ana-alvarado-instructora-full-sta1c1k
